@@ -9,7 +9,9 @@ initPage({
     "exif": "Photo metadata remover",
     "exif-d": "Remove GPS and camera data from photos without uploading them.",
     "qr": "QR code generator",
-    "qr-d": "QR codes for text, links and Wi-Fi, without tracking."
+    "qr-d": "QR codes for text, links and Wi-Fi, without tracking.",
+    "calendar": "Calendar file generator",
+    "calendar-d": "Create .ics files or Google Calendar events."
   },
   "sv": {
     "title": "Integritetsverktyg",
@@ -19,6 +21,8 @@ initPage({
     "exif": "Metadatarensare",
     "exif-d": "Ta bort GPS- och kameradata ur foton utan att ladda upp dem.",
     "qr": "QR-kodgenerator",
-    "qr-d": "QR-koder för text, länkar och wifi, utan spårning."
+    "qr-d": "QR-koder för text, länkar och wifi, utan spårning.",
+    "calendar": "Kalenderfil",
+    "calendar-d": "Skapa .ics-filer eller händelser i Google Kalender."
   }
 });

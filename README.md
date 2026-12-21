@@ -5,6 +5,7 @@ Small tools that run entirely in your browser.
 - [Password generator](https://marcusmedina.github.io/privacy-tools/password/): Strong passwords and passphrases in English or Swedish.
 - [Photo metadata remover](https://marcusmedina.github.io/privacy-tools/exif/): Remove GPS and camera data from photos without uploading them.
 - [QR code generator](https://marcusmedina.github.io/privacy-tools/qr/): QR codes for text, links and Wi-Fi, without tracking.
+- [Calendar file generator](https://marcusmedina.github.io/privacy-tools/calendar/): Create .ics files or Google Calendar events.
 
 ## Development
 
